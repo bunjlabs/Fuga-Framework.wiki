@@ -15,7 +15,7 @@ GET $/ {
 }
 
 // Using nested extensions
-GET /(.*) {
+GET $/(.*) {
     // Always check auth
     com.example.ExampleAuthController.auth()
 
