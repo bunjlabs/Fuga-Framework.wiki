@@ -6,6 +6,7 @@
 com.example.ExampleController.index()
 GET com.example.ExampleController.index()
 GET $/hello com.example.ExampleController.index()
+
 // Using extension for list of controllers
 GET $/ {
     // Controller can return response for client or continue to do current extension
