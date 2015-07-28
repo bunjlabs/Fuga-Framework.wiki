@@ -21,7 +21,7 @@ GET /(.*) {
 
     GET $/ com.example.ExampleController.index()
     GET $/page/([a-zA-Z0-1]+) com.example.ExampleController.page(1:String)
-    GET $/page/([a-zA-Z0-1]+)/edit do {
+    GET $/page/([a-zA-Z0-1]+)/edit {
        POST com.example.ExampleController.post()
        GET com.example.ExampleUploadController.edit()
    }
