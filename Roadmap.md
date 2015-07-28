@@ -30,7 +30,7 @@ GET $/(.*) {
 // Using extension for one controller
 POST $/([a-zA-z]+)/post com.example.ExampleController.post(1:String)
 
-// Using predefinded default controllers
+// Using predefined default controllers
 GET $/(.*) asset(1:String)
 GET $/(.*) view("index.html")
 
