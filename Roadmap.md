@@ -1,6 +1,6 @@
 #### First release
 
-* More complex router, controllers do-lists. For example (routes.map):
+* ~~More complex router, controllers do-lists. For example (routes.map)~~ Done!:
 ```
 // Extension parameters are optional
 com.example.ExampleController.index()
@@ -41,8 +41,8 @@ GET $/ com.example.ExampleController.index()
 ```
 * Change controller methods return type. Use class `Result` that may contain `Response` instead of using `Response` only for return type. That allow to continue do next extensions.
 * Add controller methods:
-    * `continue()`
-    * `forward(String controller, Object ... params)`
+    * ~~`continue()`~~ Done!
+    * ~~`forward(String controller, Object ... params)`~~ Deprecated
     * `error(String message)`
     * `error(Exception e)`
     * ???
