@@ -50,6 +50,6 @@ GET $/ com.example.ExampleController.index()
 * More API in template processor
     - Add ???
 * Load mime types from file.
-* For default send http headers to disable browser cache.
+* ~~For default send http headers to disable browser cache.~~ Done!
 
 
