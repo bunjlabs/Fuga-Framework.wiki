@@ -35,7 +35,7 @@ GET $/(.*) asset(1:String)
 GET $/(.*) view("index.html")
 
 // Import package
-using com.example
+use com.example
 GET $/ ExampleController.index()
 GET $/ com.example.ExampleController.index()
 ```
