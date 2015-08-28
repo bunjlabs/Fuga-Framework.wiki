@@ -41,8 +41,7 @@ GET $/ com.example.ExampleController.index()
 ```
 * Change controller methods return type. Use class `Result` that may contain `Response` instead of using `Response` only for return type. That allow to continue do next extensions.
 * Add controller methods:
-    * ~~`continue()`~~ Done!
-    * ~~`forward(String controller, Object ... params)`~~ Deprecated
+    * ~~`proceed()`~~ Done!
     * `error(String message)`
     * `error(Exception e)`
     * ???
@@ -51,5 +50,7 @@ GET $/ com.example.ExampleController.index()
     - Add ???
 * Load mime types from file.
 * ~~For default send http headers to disable browser cache.~~ Done!
+* Big file upload
+
 
 
