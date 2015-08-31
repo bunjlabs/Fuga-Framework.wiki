@@ -10,7 +10,7 @@
 * Big file upload ('multipart/form-data' and row)
 * Migrate from Mozilla Rhino to Oracle Nashorn JavaScript Engine
 * Refactor cookies implementation. Make own `Cookie` class instead of using Netty's one, and add more simplified api to the `Request` class
-* Refactor sessions implementation. Store data in client instead of server
+* Refactor sessions implementation. Store data on client instead of server
 * Implement Cache
 
 
