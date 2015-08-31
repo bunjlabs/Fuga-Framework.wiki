@@ -3,10 +3,13 @@
 * ~~More complex router, controllers do-lists. For example (routes.map)~~ Done!
 * ~~Send http headers to disable browser cache by default.~~ Done!
 * ~~Add `proceed()` controller method~~ Done!
+* Add more useful controller methods such as `badRequest`, `internalServerError` and so on
 * Add more useful exception page
-* Add more useful functions in template processor such as escape, format, nlToBr, urlEncode, etc
-* Load mime types from file.
-* Big file upload
+* Add more useful functions in template processor such as `escape`, `format`, `nlToBr`, `urlEncode`, etc
+* Load mime types from file
+* Big file upload ('multipart/form-data' and row)
 * Migrate from Mozilla Rhino to Oracle Nashorn JavaScript Engine
+* Refactor cookies implementation. Make own `Cookie` class instead of using Netty's one, and add more simplified api to the `Request` class.
+* Refactor sessions implementation.
 
 
