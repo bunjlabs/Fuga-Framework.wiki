@@ -12,7 +12,7 @@
 * Refactor cookies implementation. Make own `Cookie` class instead of using Netty's one, and add more simplified api to the `Request` class
 * Refactor sessions implementation. Store data on client instead of server (?) 
 * Implement Cache
-
+* Change api for Response construct. 
 * Implement build system for easy application deploy.
 
 
