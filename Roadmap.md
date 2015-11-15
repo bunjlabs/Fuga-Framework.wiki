@@ -14,6 +14,6 @@
 * Implement Cache (but for what?)
 * Change api for Response construct. 
 * Implement build system for easy application deploy.
-* Add ability to pass data to Context.
+* ~~Add ability to pass data to Context.~~
 * Add ability to call "micro" controllers from templates (?).
 
