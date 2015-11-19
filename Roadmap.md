@@ -10,10 +10,10 @@
 * Big file upload ('multipart/form-data' and row). Partly done
 * Migrate from Mozilla Rhino to Oracle Nashorn JavaScript Engine
 * Refactor cookies implementation. Make own `Cookie` class instead of using Netty's one, and add more simplified api to the `Request` class
-* Refactor sessions implementation. Store data on client instead of server (?) 
-* Implement Cache (but for what?)
 * Change api for Response construct. 
 * Implement build system for easy application deploy.
 * ~~Add ability to pass data to Context.~~
 * Add ability to call "micro" controllers from templates (?).
-
+* Change controll symbols in tepmlate processor ({% %} -> <% %>, {# #} -> <# #>)
+* Refactor FugaApp and Context API.
+* Implement resource manager. (one resource - multiple files)
