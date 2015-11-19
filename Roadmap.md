@@ -17,3 +17,4 @@
 * Change controll symbols in tepmlate processor ({% %} -> <% %>, {# #} -> <# #>)
 * Refactor FugaApp and Context API.
 * Implement resource manager. (one resource - multiple files)
+* Makes Controllers non-static.
