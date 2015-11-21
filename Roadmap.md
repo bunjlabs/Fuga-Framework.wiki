@@ -5,7 +5,7 @@
 * ~~Add `proceed()` controller method~~ Done!
 * ~~Add more useful controller methods such as `badRequest`, `internalServerError` and so on~~
 * Add more informative error page
-* Add more useful functions in template processor such as ~~`escape`~~, `format`, ~~`nlToBr`~~, ~~`urlEncode`~~, etc
+* ~~Add more useful functions in template processor such as `escape`, `format`, `nlToBr`, `urlEncode`~~
 * Load mime types from file
 * Big file upload ('multipart/form-data' and row). Partly done
 * Migrate from Mozilla Rhino to Oracle Nashorn JavaScript Engine
