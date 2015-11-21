@@ -15,6 +15,6 @@
 * ~~Add ability to pass data to Context.~~
 * Add ability to call "micro" controllers from templates (?).
 * ~~Change controll symbols in tepmlate processor ({% %} -> <% %>, {# #} -> <# #>)~~
-* Refactor FugaApp and Context API.
+* ~~Refactor FugaApp and Context API.~~
 * Implement resource manager. (one resource - multiple files)
 * ~~Makes Controllers non-static.~~
