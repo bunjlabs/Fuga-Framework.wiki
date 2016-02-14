@@ -1,5 +1,3 @@
-### Web Application
-
 Any Web Application that uses Fuga Framework must include:
 * Main class
 * Controllers
