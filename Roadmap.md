@@ -1,13 +1,14 @@
 #### First release
 
-* Add more informative error page
-* Load mime types from file
-* Big file upload ('multipart/form-data' and raw). Partly done
-* Refactor cookies implementation. Make own `Cookie` class instead of using Netty's one, and add more simplified api to the `Request` class
-* Change api for Response construct. 
-* Implement build system for easy application deploy.
-* Add ability to call "micro" controllers from templates (?).
-* Allow to add custom controllers for error pages (notFound, badRequest, etc)
+* [Router] Allow to refer to uplevel capture groups
+* [General] Add more informative error page
+* [General] Load mime types from file
+* [HTTP] Big file upload ('multipart/form-data' and raw). Partly done
+* [HTTP] Refactor cookies implementation. Make own `Cookie` class instead of using Netty's one, and add more simplified api to the `Request` class
+* [API] Change api for Response construct. 
+* [???] Implement build system for easy application deploy.
+* [???] Add ability to call "micro" controllers from templates (?).
+* [API] Allow to add custom controllers for error pages (notFound, badRequest, etc)
 
 
 ##### Already done
