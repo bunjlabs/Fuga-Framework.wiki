@@ -60,7 +60,7 @@ Also you can write constants in Action arguments directly. Just write that const
 GET  $/  ExampleController.index("whatever", "1.32329":float)
 ```
 
-You can use number of useful predefined Actions. There is some of it:
+You can use number of useful predefined Actions.
 
 ```
 // Simple render template with 200 OK
