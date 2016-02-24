@@ -16,5 +16,6 @@ Table of contents
     * Implement custom engine
 * Advenced
     * Dependency Injection
+    * Services
 * Examples
 * [Roadmap](https://github.com/bunjlabs/Fuga-Framework/wiki/Roadmap)
