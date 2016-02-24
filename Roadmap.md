@@ -6,6 +6,7 @@
 * [HTTP] Downloading HTTP request body as is into memory or file.
 * [HTTP] Implement Cookies
 * [General] Implement build system for easy application deploy.
+* [API] Allow to setup custom template engine
 
 #### Already done
 
