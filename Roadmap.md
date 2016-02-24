@@ -6,8 +6,6 @@
 * [HTTP] Downloading HTTP request body as is into memory or file.
 * [HTTP] Implement Cookies
 * [General] Implement build system for easy application deploy.
-* [General] Add ability to call "micro" controllers from templates (?).
-
 
 #### Already done
 
