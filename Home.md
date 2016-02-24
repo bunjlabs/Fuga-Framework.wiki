@@ -8,7 +8,7 @@ Table of contents
 * General
     * [Web Application](https://github.com/bunjlabs/Fuga-Framework/wiki/Web-Application)
     * [Actions-and-Controllers](https://github.com/bunjlabs/Fuga-Framework/wiki/Actions-and-Controllers)
-    * [Router](https://github.com/bunjlabs/Fuga-Framework/wiki/Routing)
+    * [Routing](https://github.com/bunjlabs/Fuga-Framework/wiki/Routing)
     * Templates
 * HTTP
     * Request
