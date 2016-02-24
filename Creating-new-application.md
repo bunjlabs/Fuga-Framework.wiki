@@ -20,7 +20,7 @@ public class HelloWorldController extends Controller {
 }
 ```
 
-Now whe can add this controller to routes map. Just create file `default.routes` in `config/` directory with this content:
+Now we can add this controller to routes map. Just create file `default.routes` in `config/` directory with this content:
 
 ```
 use com.example.controllers
