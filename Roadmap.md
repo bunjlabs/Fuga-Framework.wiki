@@ -7,6 +7,7 @@
 * [HTTP] Implement Cookies
 * [General] Implement build system for easy application deploy.
 * [API] Allow to setup custom template engine
+* [Services] Change services main concept. Services shouldn't be a sheduled task anyway 
 
 #### Already done
 
