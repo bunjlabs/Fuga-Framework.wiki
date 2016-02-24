@@ -60,6 +60,22 @@ Also you can write constants in Action arguments directly. Just write that const
 GET  $/  ExampleController.index("whatever", "1.32329":float)
 ```
 
+You can use number of useful predefined Actions. There is some of it:
+
+```
+// Simple render template with 200 OK
+GET $/  view("example.html")
+
+// Print string with 200 OK
+GET $/  ok("Hello world")
+
+// Push asset from assets folder
+GET $/assets/(.*) asset(1);
+
+// Generate 404 Not Found
+GET $/ notFound("404")
+```
+
 #### Advanced routing
 
 The router works pretty simple. It looks from up to down over routes map to find a matched route and calles the specified Action. If Action return a `proceed()` or `null` value, it continues to go down and looks for next matching route. If no one founded, **404 not found** will be displayed. With this behavior it is possible to write more advanced routes maps.
