@@ -7,10 +7,10 @@
 * [HTTP] Implement Cookies
 * [General] Implement build system for easy application deploy.
 * [API] Allow to setup custom template engine
-* [Services] Change services main concept. Services shouldn't be a sheduled task anyway 
 
 #### Already done
 
+* [Services] Change services main concept. Services shouldn't be a sheduled task anyway 
 * [API] Change api for Response construct. 
 * [Router] More complex router, controllers do-lists. For example (routes.map)
 * [HTTP] Send http headers to disable browser cache by default.
