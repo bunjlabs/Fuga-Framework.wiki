@@ -1,15 +1,14 @@
 #### First release
 
 * [Router] Allow to refer to uplevel capture groups
-* [Router] Allow to add custom controllers for error pages (notFound, badRequest, etc)
-* [HTTP] Load mime types from file
 * [HTTP] Downloading HTTP request body as is into memory or file.
-* [HTTP] Implement Cookies
-* [General] Implement build system for easy application deploy.
-* [API] Allow to setup custom template engine
 
 #### Already done
 
+* [Router] Allow to add custom controllers for error pages (notFound, badRequest, etc) (implemented as ErrorHandler)
+* [API] Allow to setup custom template engine
+* [HTTP] Implement Cookies
+* [HTTP] Load mime types from file
 * [Services] Change services main concept. Services shouldn't be a sheduled task anyway 
 * [API] Change api for Response construct. 
 * [Router] More complex router, controllers do-lists. For example (routes.map)
