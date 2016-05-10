@@ -27,4 +27,4 @@ public class HelloWorldApp extends FugaApp {
 }
 ```
 
-All application files including configuration ones, templates and assets are processed by embedded Resource Manager. By default it's trying to load all resources from current application directory. If it fails, resource manager will try get resources from classpath. If you want to load resource from classpath only (within jar file) you can use method `loadFromResources()`. If you have your own implementation of resource file, you always can load them by passing an `InputStream` into `load()` method.
+All application files including configuration ones, templates and assets are processed by embedded Resource Manager. By default it's trying to load all resources from current application directory. If it fails, resource manager will try get resources from classpath. If you want to load resource from classpath only (within jar file) you can use method `loadFromResources()`. If you have your own implementation of resource file, you can always load them by passing an `InputStream` into `load()` method.
