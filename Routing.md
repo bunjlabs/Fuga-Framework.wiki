@@ -8,7 +8,7 @@ A **Router map** is a specially formatted file that tells to the Router what kin
 GET  $/    com.example.ExampleController.index()
 ```
 
-There we route every `GET` request that satisfies for the `/` URI pattern to the `index()` action.
+With this map router will route every `GET` request that satisfies for the `/` URI pattern to the `index()` action of `com.example.ExampleController` class.
 
 In order to avoid writing the full path to the action there is a `use` macros.
 
@@ -46,7 +46,7 @@ With `$` you can specify a Regular expression with any number of capture groups.
 GET  $/user/(\w+)/project/(\w+)  ExampleController.project(1, 2)
 ```
 
-By default, capture group is String. But you can specify any primitive type and it's will be auto converted.
+By default, capture group type is String. But you can specify any other primitive type and it's will be auto converted if it's possible.
 
 ```
 GET  $/page/(\d+)  ExampleController.index(1:int)
@@ -69,16 +69,16 @@ GET $/  view("example.html")
 // Print string with 200 OK
 GET $/  ok("Hello world")
 
-// Push asset from assets folder
+// Push asset file from assets folder
 GET $/assets/(.*) asset(1);
 
 // Generate 404 Not Found
-GET $/ notFound("404")
+GET $/ notFound()
 ```
 
 #### Advanced routing
 
-The router works pretty simple. It looks from up to down over routes map to find a matched route and calles the specified Action. If Action return a `proceed()` or `null` value, it continues to go down and looks for next matching route. If no one founded, **404 not found** will be displayed. With this behavior it is possible to write more advanced routes maps.
+The router works pretty simple. It looks from up to down over routes map to find a matched route and calles the specified Action. If Action return a `proceed()` or `null` value, it continues to go down and looks for next matching route. If no one founded, **404 not found** will be displayed. With this behavior it is possible to write more advanced router maps.
 
 Router support `{ }` block operator. It's just groups number of actions in one route.
 
@@ -96,7 +96,7 @@ In that groups another routes with block operators can be written.
 
 ```
 $/projects {
-  ExampleController.someChecks()
+  ExampleController.someChecks()   // Return proceed()
 
   GET  ExampleController.projects()
 
