@@ -1,4 +1,4 @@
-Before the Action will process new request it should be directed to this Action. This work is for **Router**.
+Before the Action will process new request it should be directed to this Action. This work is done by the **Router**.
 
 #### Routes map basics
 
