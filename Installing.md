@@ -1,9 +1,9 @@
 We use Maven as build system. Due to the fact that we still in active developming we don't have stable or beta versions. But you can manualy download and install snapshot releases from GitHub. Anyway, you can also feel free to use our maven snapshot repository:
 ```
 <dependency>
-  <groupId>com.bunjlabs</groupId>
+  <groupId>com.bunjlabs.fuga</groupId>
   <artifactId>fuga</artifactId>
-  <version>0.3.3-SNAPSHOT</version>
+  <version>0.4.3</version>
 </dependency>
 <repositories>
   <repository>
